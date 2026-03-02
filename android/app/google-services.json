@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "662431914221",
+    "project_id": "carnova-7c34a",
+    "storage_bucket": "carnova-7c34a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:662431914221:android:4c9e894323f5d120d4d4e4",
+        "android_client_info": {
+          "package_name": "com.example.auto_swift_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0vvbBCurT-vrcZ8WVpp520bSHlPWi-7M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
